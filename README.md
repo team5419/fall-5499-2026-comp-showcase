@@ -1,0 +1,2 @@
+# 5419 Robot
+This is a template project from AdvantageKit, the framework that we use to code the robot. For resources on how to program it, visit the [training doc](https://docs.google.com/document/d/1-sF7TTlMdB7bcTV-mvmn_gXX9nfhq776WTxWPCNT6DA/edit?tab=t.8nhwwmrncd8k) JV made last year. For now, ignore the part about swerve drive and setting up the project, since the project has already been set up and your kitbot will be using differential ("tank") drive.
