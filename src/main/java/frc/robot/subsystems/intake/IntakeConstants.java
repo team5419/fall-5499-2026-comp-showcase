@@ -4,7 +4,7 @@ public class IntakeConstants {
   public static final String kLoggingRoot = "Intake/";
 
   // Intake motor CAN IDs - there are 2
-  public static final int intakeCanId = 7; // Done
+  public static final int intakeCanId = 7;//need to update all can ids
 
   // Target speeds (RPM). need to fine tune
   public static final double intakingIntakeRPM = -1500;
