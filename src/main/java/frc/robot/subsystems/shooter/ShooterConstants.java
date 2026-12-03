@@ -2,10 +2,10 @@ package frc.robot.subsystems.shooter;
 
 public class ShooterConstants {
 
-  public static final int shooterIndexer1CanId = 18;//need to update all can ids
-  public static final int shooterIndexer2CanId = 19;//need to update all can ids
-  public static final int shooterIndexer3CanId = 10;//need to update all can ids
-  public static final int shooterWheelCanId = 9;//need to update all can ids
+  public static final int shooterIndexer1CanId = 30;//need to update all can ids
+  public static final int shooterIndexer2CanId = 15;//need to update all can ids
+  public static final int shooterIndexer3CanId = 18;//need to update all can ids
+  public static final int shooterWheelCanId = 45;//need to update all can ids
 
   public static final double indexer1MotorReduction = 1.0;
   public static final double indexer2MotorReduction = 1.0;

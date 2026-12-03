@@ -21,9 +21,9 @@ public class DriveConstants {
   public static final int pigeonCanId = 9;
   public static final int leftLeaderCanId = 43;//need to update all can ids
 
-  public static final int leftFollowerCanId = 42;//need to update all can ids
-  public static final int rightLeaderCanId = 11;//need to update all can ids
-  public static final int rightFollowerCanId = 45;//need to update all can ids
+  public static final int leftFollowerCanId = 11;//need to update all can ids
+  public static final int rightLeaderCanId = 6;//need to update all can ids
+  public static final int rightFollowerCanId = 42;//need to update all can ids
 
   // Motor configuration
   public static final int currentLimit = 60;
