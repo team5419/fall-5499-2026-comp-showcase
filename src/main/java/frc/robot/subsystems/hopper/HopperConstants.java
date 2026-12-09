@@ -3,7 +3,7 @@ package frc.robot.subsystems.hopper;
 public class HopperConstants {
   public static final String kLoggingRoot = "Hopper/";
 
-  public static final int hopperDeployCanId = 50;//need to update all can ids
+  public static final int hopperDeployCanId = 50; // need to update all can ids
 
   public static final double hopperRetractPosition = 0.15;
   public static final double hopperDeployedPosition = 8.25;

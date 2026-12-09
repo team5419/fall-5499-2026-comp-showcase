@@ -2,10 +2,10 @@ package frc.robot.subsystems.shooter;
 
 public class ShooterConstants {
 
-  public static final int shooterIndexer1CanId = 30;//need to update all can ids
-  public static final int shooterIndexer2CanId = 15;//need to update all can ids
-  public static final int shooterIndexer3CanId = 18;//need to update all can ids
-  public static final int shooterWheelCanId = 45;//need to update all can ids
+  public static final int shooterIndexer1CanId = 30; // need to update all can ids
+  public static final int shooterIndexer2CanId = 15; // need to update all can ids
+  public static final int shooterIndexer3CanId = 18; // need to update all can ids
+  public static final int shooterWheelCanId = 45; // need to update all can ids
 
   public static final double indexer1MotorReduction = 1.0;
   public static final double indexer2MotorReduction = 1.0;
@@ -29,8 +29,8 @@ public class ShooterConstants {
   so that we can be more consistant in shooting*/
 
   // Target speeds (RPM).
-  public static final double shootingShooterRPM = -4000;
-  public static final double shootingUnstuckRPM = 2000;
+  public static final double shootingShooterRPM = 4000;
+  public static final double shootingUnstuckRPM = -2000;
   // How close (RPM) counts as "up to speed"
   public static final double shooterRPMTolerance = 100;
   // gear ratio or motor rotations/shooter rotations

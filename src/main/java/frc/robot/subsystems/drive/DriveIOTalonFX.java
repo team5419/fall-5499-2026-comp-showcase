@@ -54,6 +54,7 @@ public class DriveIOTalonFX implements DriveIO {
     config.CurrentLimits.SupplyCurrentLimitEnable = true;
     config.MotorOutput.NeutralMode = NeutralModeValue.Brake;
     config.Feedback.SensorToMechanismRatio = motorReduction;
+    // config.MotorOutput.InvertedValue = false;
     config.Slot0.kP = realKp;
     config.Slot0.kD = realKd;
 

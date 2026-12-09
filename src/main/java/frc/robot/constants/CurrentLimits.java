@@ -16,9 +16,9 @@ public class CurrentLimits {
   // Spindexer
   public static final double kSpindexerSupplyCurrentLimit = 20.0;
   // Turret
-  public static final double kSwerveDriveSupplyCurrentLimit = 60.0;
+  public static final double kSwerveDriveSupplyCurrentLimit = 40.0;
   // Turret
   public static final double kSwerveSteerSupplyCurrentLimit = 30.0;
   // Turret
-  public static final double kTurretSupplyCurrentLimit = 35.0;
+  public static final double kTurretSupplyCurrentLimit = 30.0;
 }

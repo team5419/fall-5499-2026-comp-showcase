@@ -9,11 +9,11 @@ package frc.robot.subsystems.superstructure;
 
 public class SuperstructureConstants {
   // feeder constants
-  public static final int feederCanId = 5;
+  public static final int feederCanId = 55;
   public static final double feederMotorReduction = 1.0;
   public static final int feederCurrentLimit = 60;
   // intake launch constants
-  public static final int intakeLauncherCanId = 6;
+  public static final int intakeLauncherCanId = 99;
   public static final double intakeLauncherMotorReduction = 1.0;
   public static final int intakeLauncherCurrentLimit = 60;
 
